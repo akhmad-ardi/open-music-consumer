@@ -14,7 +14,7 @@ class MailSender {
 
   sendEmail(targetEmail, content) {
     const message = {
-      from: 'Open Music App',
+      from: 'Open Music App <no-reply@openmusic.com>',
       to: targetEmail,
       subject: 'Ekspor Playlist',
       text: 'Terlampir hasil dari ekspor playlist',
